@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+
+# Data: keep the sample, ignore bulky pulls
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Generated outputs are committed so the README preview and ParaView files are
+# visible on GitHub. Uncomment to keep the repo lean and regenerate locally.
+# outputs/paraview/*
+# outputs/previews/*
+# outputs/tables/*

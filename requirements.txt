@@ -1,0 +1,8 @@
+# Runtime dependencies for the Streamlit app and the pipeline.
+# The pipeline produces ParaView .vtp files with these alone (built-in writer).
+# For higher-fidelity VTK output, also install requirements-paraview.txt.
+streamlit>=1.32
+plotly>=5.20
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7

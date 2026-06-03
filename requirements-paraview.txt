@@ -1,0 +1,5 @@
+# Optional, local-only. PyVista (and VTK) upgrade the .vtp export to validated
+# VTK output. The pipeline already writes valid .vtp without these via a
+# built-in ASCII writer, so this is not needed for the Streamlit app and is
+# kept out of requirements.txt to keep Streamlit Community Cloud deploys light.
+pyvista>=0.43
